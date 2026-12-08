@@ -11,7 +11,7 @@ SHOP_URL = "https://www.byggoverskott.se"
 OUT = os.path.join("site", "prisjakt.xml")
 API_VERSION = "2026-10"
 USED_TAGS = {"begagnat", "återbruk"}  # taggar som ger skick "used" (återbruk = gamla taggen)
-MIN_PRICE = 199  # kr inkl. moms; billigare produkter tas inte med (klickkostnaden äter marginalen)
+MIN_PRICE = 279  # kr inkl. moms; billigare produkter tas inte med (klickkostnaden äter marginalen)
 
 # ---------- Shopify ----------
 E = os.environ
